@@ -3,6 +3,7 @@ import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
 import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
 import systemOneModels from "@/content/video/covers/system-one-models.webp";
+import teamDiBot from "@/content/video/covers/team-di-bot.webp";
 
 /**
  * Copertine ufficiali dei video, per slug. Prendono il posto della miniatura di YouTube;
@@ -13,6 +14,7 @@ const videoCovers: Record<string, StaticImageData> = {
   firecrawl,
   "git-e-github": gitEGithub,
   "system-one-models": systemOneModels,
+  "team-di-bot": teamDiBot,
 };
 
 export function getVideoCover(slug: string): StaticImageData | undefined {
