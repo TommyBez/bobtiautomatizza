@@ -155,6 +155,7 @@ for (const [slug, uploadDate, day, shown] of reported) {
 
 // Orari reali di pubblicazione su YouTube: non vanno arrotondati (la pillola del 16/11 era scritta 08:00:00Z).
 const youtubeUploads = [
+  ["/video/piano-editoriale", "2026-12-03T08:00:30Z", "3 dicembre 2026"],
   ["/video/team-di-bot", "2026-12-01T08:00:21Z", "1 dicembre 2026"],
   ["/video/firecrawl", "2026-11-26T08:00:19Z", "26 novembre 2026"],
   ["/video/system-one-models", "2026-11-24T08:28:35Z", "24 novembre 2026"],
@@ -227,6 +228,7 @@ test("le liste sono dalla più recente, e le puntate attuali restano nello stess
   }
   // Solo l'ordine relativo delle puntate di oggi: una puntata nuova, ovunque cada, non rompe il test.
   const today = [
+    "piano-editoriale",
     "team-di-bot",
     "firecrawl",
     "system-one-models",
