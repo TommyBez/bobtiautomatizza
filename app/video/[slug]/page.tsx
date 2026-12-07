@@ -122,6 +122,13 @@ async function VideoDetail({ params }: { params: Params }) {
             format={video.format}
             cover={cover}
           />
+          {video.instagram ? (
+            <p className="mt-3 text-sm">
+              <a href={video.instagram} className="hover:text-primary">
+                Instagram
+              </a>
+            </p>
+          ) : null}
         </div>
 
         <div className="max-w-2xl">

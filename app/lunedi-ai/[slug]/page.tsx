@@ -8,6 +8,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { YouTubeEmbed } from "@/components/youtube-embed";
 import { getPillole } from "@/lib/content";
 import { formatDate, formatPeriodFromTo, site } from "@/lib/site";
+import { getPillolaCover } from "@/lib/video-covers";
 
 type Params = PageProps<"/lunedi-ai/[slug]">["params"];
 
@@ -71,7 +72,15 @@ async function PillolaDetail({ params }: { params: Params }) {
             id={pillola.youtubeId}
             title={pillola.youtubeTitle}
             format={pillola.format}
+            cover={getPillolaCover(slug)}
           />
+          {pillola.instagram ? (
+            <p className="mt-3 text-sm">
+              <a href={pillola.instagram} className="hover:text-primary">
+                Instagram
+              </a>
+            </p>
+          ) : null}
         </div>
 
         <div>

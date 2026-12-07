@@ -23,6 +23,8 @@ export type VideoMeta = {
   /** Etichette libere: diventano pagine argomento solo da 3 video in su. */
   topics: string[];
   tools: string[];
+  /** Link al reel Instagram della stessa puntata: se c'è, compare sotto il player. */
+  instagram?: string;
 };
 
 /** Video caricato: `date` è già validata, quindi va direttamente nei dati strutturati. */
@@ -40,6 +42,8 @@ export type PillolaMeta = {
   date: string;
   /** Settimana coperta, es. "30 ottobre – 6 novembre 2026". */
   period: string;
+  /** Come `VideoMeta.instagram`. */
+  instagram?: string;
   items: { title: string; text?: string; source?: string }[];
 };
 

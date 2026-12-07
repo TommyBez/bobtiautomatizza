@@ -1,4 +1,5 @@
 import type { StaticImageData } from "next/image";
+import lunedi20261207 from "@/content/pillole/covers/2026-12-07.webp";
 import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
 import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
@@ -21,4 +22,13 @@ const videoCovers: Record<string, StaticImageData> = {
 
 export function getVideoCover(slug: string): StaticImageData | undefined {
   return Object.hasOwn(videoCovers, slug) ? videoCovers[slug] : undefined;
+}
+
+/** Come `videoCovers`, per le puntate del lunedì (slug = data). Senza copertina resta la miniatura di YouTube. */
+const pillolaCovers: Record<string, StaticImageData> = {
+  "2026-12-07": lunedi20261207,
+};
+
+export function getPillolaCover(slug: string): StaticImageData | undefined {
+  return Object.hasOwn(pillolaCovers, slug) ? pillolaCovers[slug] : undefined;
 }
