@@ -4,6 +4,7 @@ import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
 import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
 import pianoEditoriale from "@/content/video/covers/piano-editoriale.webp";
+import receptionElevenlabs from "@/content/video/covers/reception-elevenlabs.webp";
 import systemOneModels from "@/content/video/covers/system-one-models.webp";
 import teamDiBot from "@/content/video/covers/team-di-bot.webp";
 
@@ -16,6 +17,7 @@ const videoCovers: Record<string, StaticImageData> = {
   firecrawl,
   "git-e-github": gitEGithub,
   "piano-editoriale": pianoEditoriale,
+  "reception-elevenlabs": receptionElevenlabs,
   "system-one-models": systemOneModels,
   "team-di-bot": teamDiBot,
 };

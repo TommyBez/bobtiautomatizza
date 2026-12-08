@@ -155,6 +155,7 @@ for (const [slug, uploadDate, day, shown] of reported) {
 
 // Orari reali di pubblicazione su YouTube: non vanno arrotondati (la pillola del 16/11 era scritta 08:00:00Z).
 const youtubeUploads = [
+  ["/video/reception-elevenlabs", "2026-12-08T11:18:53Z", "8 dicembre 2026"],
   ["/video/piano-editoriale", "2026-12-03T08:00:30Z", "3 dicembre 2026"],
   ["/video/team-di-bot", "2026-12-01T08:00:21Z", "1 dicembre 2026"],
   ["/video/firecrawl", "2026-11-26T08:00:19Z", "26 novembre 2026"],
@@ -178,8 +179,12 @@ for (const [pagePath, uploadDate, shown] of youtubeUploads) {
   });
 }
 
-// Link ai reel Instagram delle puntate: il campo è opzionale e per ora c'è solo su queste due.
+// Link ai reel Instagram delle puntate: il campo è opzionale e per ora c'è solo su queste.
 const instagramReels = [
+  [
+    "/video/reception-elevenlabs",
+    "https://www.instagram.com/reel/Dgr4JeWuJgW/",
+  ],
   ["/video/piano-editoriale", "https://www.instagram.com/reel/Dger2QdJNP5/"],
   [
     `${site.mondayPath}/2026-12-07`,
@@ -248,6 +253,7 @@ test("le liste sono dalla più recente, e le puntate attuali restano nello stess
   }
   // Solo l'ordine relativo delle puntate di oggi: una puntata nuova, ovunque cada, non rompe il test.
   const today = [
+    "reception-elevenlabs",
     "piano-editoriale",
     "team-di-bot",
     "firecrawl",
