@@ -3,6 +3,7 @@ import lunedi20261207 from "@/content/pillole/covers/2026-12-07.webp";
 import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
 import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
+import mcp from "@/content/video/covers/mcp.webp";
 import pianoEditoriale from "@/content/video/covers/piano-editoriale.webp";
 import receptionElevenlabs from "@/content/video/covers/reception-elevenlabs.webp";
 import systemOneModels from "@/content/video/covers/system-one-models.webp";
@@ -16,6 +17,7 @@ const videoCovers: Record<string, StaticImageData> = {
   "cosa-e-una-skill": cosaEUnaSkill,
   firecrawl,
   "git-e-github": gitEGithub,
+  mcp,
   "piano-editoriale": pianoEditoriale,
   "reception-elevenlabs": receptionElevenlabs,
   "system-one-models": systemOneModels,
