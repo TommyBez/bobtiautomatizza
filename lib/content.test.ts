@@ -182,6 +182,7 @@ for (const [pagePath, uploadDate, shown] of youtubeUploads) {
 
 // Link ai reel Instagram delle puntate: il campo è opzionale e per ora c'è solo su queste.
 const instagramReels = [
+  ["/video/mcp", "https://www.instagram.com/reel/DgwtVm0PQPa/"],
   [
     "/video/reception-elevenlabs",
     "https://www.instagram.com/reel/Dgr4JeWuJgW/",
