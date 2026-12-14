@@ -62,7 +62,9 @@ export function PillolaNote({ pillola }: { pillola: Pillola }) {
           {site.monday}
         </p>
         <p className="font-heading text-2xl font-bold">{pillola.title}</p>
-        <p className="text-muted-foreground">{pillola.period}</p>
+        {pillola.period ? (
+          <p className="text-muted-foreground">{pillola.period}</p>
+        ) : null}
       </CardHeader>
       <CardContent className="px-6">
         <ol className="space-y-3">

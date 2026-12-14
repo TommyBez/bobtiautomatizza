@@ -40,8 +40,8 @@ export type PillolaMeta = {
   format: "short" | "long";
   /** Come `VideoMeta.date`: data e ora ISO 8601 con fuso, validata al caricamento. */
   date: string;
-  /** Settimana coperta, es. "30 ottobre – 6 novembre 2026". */
-  period: string;
+  /** Settimana coperta, es. "30 ottobre – 6 novembre 2026". Se manca, la pagina non indica date. */
+  period?: string;
   /** Come `VideoMeta.instagram`. */
   instagram?: string;
   items: { title: string; text?: string; source?: string }[];
