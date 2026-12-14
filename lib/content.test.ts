@@ -193,6 +193,10 @@ const instagramReels = [
     `${site.mondayPath}/2026-12-07`,
     "https://www.instagram.com/reel/Dgo0tCGhkJM/",
   ],
+  [
+    `${site.mondayPath}/2026-12-14`,
+    "https://www.instagram.com/reel/Dg7Jvo_Bb0A/",
+  ],
 ] as const;
 
 for (const [pagePath, reel] of instagramReels) {
@@ -205,11 +209,10 @@ for (const [pagePath, reel] of instagramReels) {
   });
 }
 
-// Puntata del 14/12: il Reel arriva dopo e i testi approvati non dicono il periodo coperto.
-test(`${site.mondayPath}/2026-12-14: senza Instagram e senza periodo`, () => {
+// Puntata del 14/12: i testi approvati non dicono il periodo coperto.
+test(`${site.mondayPath}/2026-12-14: senza periodo`, () => {
   const pillola = pillole.find((p) => p.slug === "2026-12-14");
   assert.ok(pillola, "2026-12-14 non caricata");
-  assert.equal(pillola.instagram, undefined);
   assert.equal(pillola.period, undefined);
 });
 
