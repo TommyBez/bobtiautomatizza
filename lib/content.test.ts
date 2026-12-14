@@ -162,6 +162,7 @@ const youtubeUploads = [
   ["/video/firecrawl", "2026-11-26T08:00:19Z", "26 novembre 2026"],
   ["/video/system-one-models", "2026-11-24T08:28:35Z", "24 novembre 2026"],
   ["/video/git-e-github", "2026-11-19T08:00:33Z", "19 novembre 2026"],
+  [`${site.mondayPath}/2026-12-14`, "2026-12-14T09:30:10Z", "14 dicembre 2026"],
   [`${site.mondayPath}/2026-12-07`, "2026-12-07T07:03:01Z", "7 dicembre 2026"],
   [`${site.mondayPath}/2026-11-23`, "2026-11-23T08:00:03Z", "23 novembre 2026"],
   [`${site.mondayPath}/2026-11-16`, "2026-11-16T08:00:09Z", "16 novembre 2026"],
@@ -192,6 +193,10 @@ const instagramReels = [
     `${site.mondayPath}/2026-12-07`,
     "https://www.instagram.com/reel/Dgo0tCGhkJM/",
   ],
+  [
+    `${site.mondayPath}/2026-12-14`,
+    "https://www.instagram.com/reel/Dg7Jvo_Bb0A/",
+  ],
 ] as const;
 
 for (const [pagePath, reel] of instagramReels) {
@@ -203,6 +208,13 @@ for (const [pagePath, reel] of instagramReels) {
     assert.equal(item.instagram, reel);
   });
 }
+
+// Puntata del 14/12: i testi approvati non dicono il periodo coperto.
+test(`${site.mondayPath}/2026-12-14: senza periodo`, () => {
+  const pillola = pillole.find((p) => p.slug === "2026-12-14");
+  assert.ok(pillola, "2026-12-14 non caricata");
+  assert.equal(pillola.period, undefined);
+});
 
 test("ogni video e ogni puntata del lunedì arriva a JSON-LD e sitemap con un datetime valido", () => {
   assert.ok(videos.length >= 5 && pillole.length >= 3);
@@ -273,6 +285,7 @@ test("le liste sono dalla più recente, e le puntate attuali restano nello stess
     today,
   );
   const lunedi = [
+    "2026-12-14",
     "2026-12-07",
     "2026-11-23",
     "2026-11-16",
