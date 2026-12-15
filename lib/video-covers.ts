@@ -1,6 +1,7 @@
 import type { StaticImageData } from "next/image";
 import lunedi20261207 from "@/content/pillole/covers/2026-12-07.webp";
 import lunedi20261214 from "@/content/pillole/covers/2026-12-14.webp";
+import botMarketplace from "@/content/video/covers/bot-marketplace.webp";
 import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
 import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
@@ -15,6 +16,7 @@ import teamDiBot from "@/content/video/covers/team-di-bot.webp";
  * i video senza copertina qui continuano a usare quella.
  */
 const videoCovers: Record<string, StaticImageData> = {
+  "bot-marketplace": botMarketplace,
   "cosa-e-una-skill": cosaEUnaSkill,
   firecrawl,
   "git-e-github": gitEGithub,
