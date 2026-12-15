@@ -19,7 +19,6 @@ const facts = [
   "Sviluppatore dal 2017",
   "Ex CTO di una startup dell'energia",
   "Libero professionista dal 2025",
-  "SpaceXAI Ambassador",
 ];
 
 export default function ChiSonoPage() {
