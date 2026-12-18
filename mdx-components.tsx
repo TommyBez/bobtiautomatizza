@@ -1,6 +1,10 @@
 import type { MDXComponents } from "mdx/types";
 
 const components: MDXComponents = {
+  // Gli URL scritti come testo (es. le fonti) non hanno punti di a capo: a 390px allargavano
+  // la colonna. `wrap-anywhere` li spezza solo se non entrano e, a differenza di break-word,
+  // riduce anche il min-content, quindi la colonna grid/flex che li contiene non si allarga.
+  wrapper: (props) => <div className="wrap-anywhere" {...props} />,
   h2: (props) => (
     <h2
       className="mt-10 mb-3 font-heading text-2xl font-bold first:mt-0"
