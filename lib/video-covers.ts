@@ -7,6 +7,7 @@ import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
 import mcp from "@/content/video/covers/mcp.webp";
 import pianoEditoriale from "@/content/video/covers/piano-editoriale.webp";
+import privacyEAi from "@/content/video/covers/privacy-e-ai.webp";
 import receptionElevenlabs from "@/content/video/covers/reception-elevenlabs.webp";
 import systemOneModels from "@/content/video/covers/system-one-models.webp";
 import teamDiBot from "@/content/video/covers/team-di-bot.webp";
@@ -22,6 +23,7 @@ const videoCovers: Record<string, StaticImageData> = {
   "git-e-github": gitEGithub,
   mcp,
   "piano-editoriale": pianoEditoriale,
+  "privacy-e-ai": privacyEAi,
   "reception-elevenlabs": receptionElevenlabs,
   "system-one-models": systemOneModels,
   "team-di-bot": teamDiBot,
