@@ -9,6 +9,7 @@ import gitEGithub from "@/content/video/covers/git-e-github.webp";
 import mcp from "@/content/video/covers/mcp.webp";
 import pianoEditoriale from "@/content/video/covers/piano-editoriale.webp";
 import privacyEAi from "@/content/video/covers/privacy-e-ai.webp";
+import promptInjection from "@/content/video/covers/prompt-injection.webp";
 import receptionElevenlabs from "@/content/video/covers/reception-elevenlabs.webp";
 import systemOneModels from "@/content/video/covers/system-one-models.webp";
 import teamDiBot from "@/content/video/covers/team-di-bot.webp";
@@ -25,6 +26,7 @@ const videoCovers: Record<string, StaticImageData> = {
   mcp,
   "piano-editoriale": pianoEditoriale,
   "privacy-e-ai": privacyEAi,
+  "prompt-injection": promptInjection,
   "reception-elevenlabs": receptionElevenlabs,
   "system-one-models": systemOneModels,
   "team-di-bot": teamDiBot,
