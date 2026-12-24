@@ -3,6 +3,7 @@ import lunedi20261207 from "@/content/pillole/covers/2026-12-07.webp";
 import lunedi20261214 from "@/content/pillole/covers/2026-12-14.webp";
 import lunedi20261221 from "@/content/pillole/covers/2026-12-21.webp";
 import botMarketplace from "@/content/video/covers/bot-marketplace.webp";
+import claudeInstallAsApp from "@/content/video/covers/claude-install-as-app.webp";
 import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
 import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
@@ -20,6 +21,7 @@ import teamDiBot from "@/content/video/covers/team-di-bot.webp";
  */
 const videoCovers: Record<string, StaticImageData> = {
   "bot-marketplace": botMarketplace,
+  "claude-install-as-app": claudeInstallAsApp,
   "cosa-e-una-skill": cosaEUnaSkill,
   firecrawl,
   "git-e-github": gitEGithub,
