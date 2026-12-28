@@ -2,6 +2,7 @@ import type { StaticImageData } from "next/image";
 import lunedi20261207 from "@/content/pillole/covers/2026-12-07.webp";
 import lunedi20261214 from "@/content/pillole/covers/2026-12-14.webp";
 import lunedi20261221 from "@/content/pillole/covers/2026-12-21.webp";
+import lunedi20261228 from "@/content/pillole/covers/2026-12-28.webp";
 import botMarketplace from "@/content/video/covers/bot-marketplace.webp";
 import claudeInstallAsApp from "@/content/video/covers/claude-install-as-app.webp";
 import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
@@ -43,6 +44,7 @@ const pillolaCovers: Record<string, StaticImageData> = {
   "2026-12-07": lunedi20261207,
   "2026-12-14": lunedi20261214,
   "2026-12-21": lunedi20261221,
+  "2026-12-28": lunedi20261228,
 };
 
 export function getPillolaCover(slug: string): StaticImageData | undefined {
