@@ -9,6 +9,7 @@ import cosaEUnaSkill from "@/content/video/covers/cosa-e-una-skill.webp";
 import firecrawl from "@/content/video/covers/firecrawl.webp";
 import gitEGithub from "@/content/video/covers/git-e-github.webp";
 import mcp from "@/content/video/covers/mcp.webp";
+import modelloAgenteHarness from "@/content/video/covers/modello-agente-harness.webp";
 import pianoEditoriale from "@/content/video/covers/piano-editoriale.webp";
 import privacyEAi from "@/content/video/covers/privacy-e-ai.webp";
 import promptInjection from "@/content/video/covers/prompt-injection.webp";
@@ -27,6 +28,7 @@ const videoCovers: Record<string, StaticImageData> = {
   firecrawl,
   "git-e-github": gitEGithub,
   mcp,
+  "modello-agente-harness": modelloAgenteHarness,
   "piano-editoriale": pianoEditoriale,
   "privacy-e-ai": privacyEAi,
   "prompt-injection": promptInjection,
